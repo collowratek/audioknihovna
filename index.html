@@ -20,7 +20,7 @@
      Neumí dvě věci: zabránit odchodu dat přesměrováním stránky a zabránit
      zneužití samotného Webshare (povolený cíl je povolený cíl). Tohle hlídá
      jedině kontrola změn. Vložení do cizího rámu řeší program sám. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-aRxD6K2lstPd7HtdsCBbl336Q/yp4yO6zZzGZElLMVs='; script-src-attr 'none'; worker-src 'none'; style-src 'unsafe-inline'; img-src 'self' data: https://*.wsfiles.cz; media-src https://*.wsfiles.cz; connect-src https://webshare.cz https://upload2.wsup.cz; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Pwi6pLVKi9niUP/ENk28wN2zAh9XsyyPGtjFNXcH1ww='; script-src-attr 'none'; worker-src 'none'; style-src 'unsafe-inline'; img-src 'self' data: https://*.wsfiles.cz; media-src https://*.wsfiles.cz; connect-src https://webshare.cz https://upload2.wsup.cz; base-uri 'none'; object-src 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07040f">
 <title>Audioknihovna</title>
@@ -567,7 +567,7 @@ const coverCache = {};
    Záporný nález (kniha obálku nemá) se pamatuje jen den: obálka může
    přibýt kdykoli a bez toho by ji zařízení, které knihovnu otevřelo dřív,
    neukázalo nikdy. Číslo verze zahodí celou mapu, když se zde něco změní. */
-const OBALKY_VERZE = 2;
+const OBALKY_VERZE = 3;
 const DEN = 24 * 60 * 60 * 1000;
 let obalkyMapa = (() => {
   try {
