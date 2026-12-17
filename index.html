@@ -20,7 +20,7 @@
      Neumí dvě věci: zabránit odchodu dat přesměrováním stránky a zabránit
      zneužití samotného Webshare (povolený cíl je povolený cíl). Tohle hlídá
      jedině kontrola změn. Vložení do cizího rámu řeší program sám. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lUOHEsGjyCUbh3zJDIqW6fRqj/tnJ15raUuA+yRgGYw='; script-src-attr 'none'; worker-src 'none'; style-src 'unsafe-inline'; img-src 'self' data: https://*.wsfiles.cz; media-src https://*.wsfiles.cz; connect-src https://webshare.cz https://upload2.wsup.cz; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-V9LEHQlcuD+YG9Eks08D1/FPQQ/UuGGewQdqrs5D+Jc='; script-src-attr 'none'; worker-src 'none'; style-src 'unsafe-inline'; img-src 'self' data: https://*.wsfiles.cz; media-src https://*.wsfiles.cz; connect-src https://webshare.cz https://upload2.wsup.cz; base-uri 'none'; object-src 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07040f">
 <title>Audioknihovna</title>
@@ -596,6 +596,7 @@ const videno = {
 /* Knihy vypsané první, v tomto pořadí; zbytek pak abecedně.
    Nový přírůstek se píše na začátek seznamu, aby byl v knihovně vlevo nahoře. */
 const PRVNI = [
+  'Chiang, Ted - Příběhy vašeho života',
   'Ishiguro, Kazuo - Neopouštěj mě',
   'Tolkien, J. R. R. - Pán prstenů 3 - Návrat krále',
   'Hrubín, František - Srpnová neděle',
